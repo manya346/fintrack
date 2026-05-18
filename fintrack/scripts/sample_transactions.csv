@@ -1,0 +1,6 @@
+amount,type,category,date,note
+3000.00,INCOME,Salary,2026-05-10,Freelance payment
+450.00,EXPENSE,Food,2026-05-11,Groceries
+1200.00,EXPENSE,Rent,2026-05-12,Monthly rent
+200.00,EXPENSE,Transport,2026-05-13,Cab rides
+5000.00,INCOME,Salary,2026-05-14,Main salary
